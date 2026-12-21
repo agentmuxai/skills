@@ -1,5 +1,7 @@
 # AgentMux computer-use skills
 
+Part of [AgentMux](https://agentmux.ai), the open-source software factory for people and agents.
+
 Per-application knowledge for agents that drive desktop apps: how to control the app, best route first (its own API, a plug-in, shortcuts, then clicks), its traps, and a check after each step. Each one is a standard [Agent Skill](https://agentskills.io/) folder, so any agent that reads `SKILL.md` can use it, plus a small manifest AgentMux reads.
 
 They are installed on demand from **Memory > Skills > Browse** in [AgentMux](https://github.com/agentmuxai/agentmux), not shipped in the app. A skill grants nothing: the person still grants control of each app, and AgentMux checks every download's hash and signature before it asks.
